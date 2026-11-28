@@ -3,23 +3,33 @@
 {% block title %}QuestMind - Notas{% endblock %}
 
 {% block content %}
-    <div class="m-2 flex ml-12">
-        <div>
-            <div class="w-180 h-100 border-2 border-black dark:border-gray-500 rounded-[10px] bg-purple-500
-            dark:bg-purple-800 transition-colors">
-                <span class="m-1.5 dark:text-gray-300">Notas</span>
-                <textarea class="w-full h-93 rounded-b-[10px] outline-none resize-none bg-gray-200 p-1.5
-                border-t-2 border-black dark:border-gray-500 dark:bg-gray-900 dark:text-gray-300"
+    <div class="m-2 flex flex-1 ml-12 gap-2">
+        <div class="flex flex-col w-[60%] h-full gap-2">
+            <!-- Painel de Notas -->
+            <div class="w-full h-[70%] flex flex-col border border-black dark:border-violet-900/50 rounded-[10px] overflow-hidden shadow-sm dark:shadow-none transition-colors">
+                <div class="flex px-3 py-2 items-center bg-violet-200/70 dark:bg-violet-950/40 border-b border-violet-300 dark:border-violet-900/30">
+                    <span class="font-semibold text-violet-950 dark:text-violet-300">Notas</span>
+                    <button type="button" class="ml-auto px-3 py-1 text-sm font-medium rounded-lg bg-violet-600 hover:bg-violet-700 dark:bg-violet-800 dark:hover:bg-violet-700 text-white shadow-xs transition-colors cursor-pointer">
+                        Download
+                    </button>
+                </div>
+                <textarea class="flex-1 w-full outline-none resize-none p-3 bg-white dark:bg-slate-900/60 text-slate-900 dark:text-slate-200 placeholder:text-slate-500 dark:placeholder:text-slate-500 transition-colors"
                 name="notas" id="notas" placeholder="Digite suas anotações aqui..."></textarea>
             </div>
     
-            <div id="explicacao" class="h-57 border-2 border-black dark:border-gray-500 rounded-[10px] mt-1 p-1.5">
-                <p class="dark:text-gray-300">Explicação</p>
+            <!-- Painel de Explicação -->
+            <div id="explicacao" class="h-[30%] w-full border border-black dark:border-slate-800 bg-white dark:bg-slate-900/40 rounded-[10px] p-3 shadow-sm dark:shadow-none transition-colors">
+                <p class="font-semibold text-slate-900 dark:text-slate-300">Explicação</p>
             </div>
         </div>
 
-        <div id="perguntas" class="h-full ml-1 border-2 border-black dark:border-gray-500 rounded-[10px] w-137 p-1.5">
-            <p class="dark:text-gray-300">Perguntas</p>
+        <!-- Painel de Questões -->
+        <div id="perguntas" class="h-full w-[40%] flex flex-col border border-black dark:border-slate-800 bg-white dark:bg-slate-900/40 rounded-[10px] p-3 shadow-sm dark:shadow-none transition-colors">
+            <p class="font-semibold text-slate-900 dark:text-slate-300">Questões</p>
+
+            <button type="button" class="mt-auto py-2 px-4 rounded-lg font-medium bg-slate-200 hover:bg-slate-300 text-slate-900 border border-black dark:bg-slate-800/80 dark:hover:bg-slate-700/80 dark:border-slate-700 dark:text-slate-300 transition-colors cursor-pointer">
+                Explicação
+            </button>
         </div>
     </div>
 {% endblock %}

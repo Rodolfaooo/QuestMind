@@ -5,17 +5,13 @@
 {% block content %}
 {% load static %}
     <div class="flex justify-center min-h-screen w-full ml-10">
-        <div class="flex mt-auto mb-4 bg-gray-500  border-2 border-gray-700 focus-within:border-purple-600
-        transition-colors rounded-[10px] items-center field-sizing-content max-h-35 overflow-y-auto">
-            <textarea name="question" class="h-10 m-1.5 p-2 w-150 rounded-[10px] appearance-none 
-            outline-none resize-none border-none bg-transparent text-black field-sizing-content max-h-35
-            h-auto overflow-y-auto"
+        <div class="flex mt-auto mb-4 bg-white dark:bg-slate-900/60 border border-black dark:border-slate-800 focus-within:border-violet-500 dark:focus-within:border-violet-600 focus-within:ring-2 focus-within:ring-violet-500/20 dark:focus-within:ring-violet-600/20 transition-all rounded-[10px] items-center field-sizing-content max-h-35 overflow-y-auto shadow-sm">
+            <textarea name="question" class="min-h-10 m-1.5 p-2 w-150 rounded-[10px] appearance-none outline-none resize-none border-none bg-transparent text-black dark:text-slate-200 field-sizing-content max-h-35 overflow-y-auto"
                 id="question" placeholder="Digite o conteúdo aqui..."></textarea>
 
-            <button type="button" class="w-8 h-8 rounded-[10px] border-2 hover:bg-gray-600
-             flex justify-center items-center m-1.5 mb-2 self-end">
+            <button type="button" class="group w-9 h-9 rounded-lg border border-black    dark:border-slate-700 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-violet-800/60 dark:hover:border-violet-700 flex justify-center items-center m-1.5 mb-2 self-end transition-colors cursor-pointer">
                 <img src="{% static 'images/setting-config-svgrepo-com.svg' %}" alt="Adicionar" 
-                class="w-6 h-6 m-1">
+                class="w-5 h-5 dark:invert opacity-75 group-hover:opacity-100 transition-opacity">
             </button>
         </div>
     </div>

@@ -1,0 +1,97 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% include './partials/_linkHeader.html' %}
+
+    <title>QuestMind - Page</title>
+</head>
+<body class="flex flex-col items-center min-h-screen bg-gray-200 dark:bg-gray-900 transition-colors">
+    <header class="fixed flex flex-row w-full border-b-2 border-violet-900 h-[10vh] items-center bg-gray-200 dark:bg-gray-900">
+        <img src="{% static 'images/image.svg' %}" alt="Logo" class="w-8 ml-1">
+        <a href="#objetivo-site" class="dark:text-slate-300 p-1 m-1 font-mono">Bem-Vindo</a>
+        <a href="#sessoes" class="dark:text-slate-300 p-1 m-1 font-mono">Sessões</a>
+    </header>
+
+    
+    <div class="mt-20">
+        <div class="flex w-full justify-center mb-5 mt-5 items-center">
+            <p class="big-prase dark:text-slate-300 mr-5 ml-5 text-4xl font-serif text-center">O espaço criado para você focar no que importa: aprender.</p>
+        </div>
+
+        <div id="objetivo-site" class="flex flex-col p-2 items-center mt-20">
+            <h1 class="flex pl-5 pb-2 mb-5 border-b-2 border-black dark:border-slate-300 font-mono dark:text-slate-300 text-4xl w-[80%]">Objetivo</h1>
+
+            <p class="big-text text-justify dark:text-slate-300 w-[80%] font-mono">
+                Olá! Seja muito bem vindo! Espero que possa estudar com tranquilidade com o nosso site, ele tem como
+                objetivo ajudar pessoas como você a ter um ambiente virtual adequado para realizar seus estudos. Ele 
+                contem algumas funcionalidades que estão explicadas em seguida, espero que aproveite!
+            </p>
+        </div>
+
+        <div id="sessoes"class="flex flex-col mt-20 w-full items-center">
+            <h1 class="flex pl-5 pb-2 mb-5 border-b-2 border-black dark:border-slate-300 font-mono dark:text-slate-300 text-4xl w-[80%]">Sessões do Site</h1>
+            
+            <div id="sessao_conversa" class="flex p-2 justify-center">
+                <div class="flex w-[80%] items-center">
+                    <p class="big-text text-justify dark:text-slate-300 w-[70%] mr-5 font-mono">
+                        Umas das primeiras sessões que se pode encontrar no QuestMind é o de Conversa. Aqui você
+                        pode pedir para gerar uma determinada quantidade de questões e como você quer que elas sejam
+                        geradas. Isso tudo pode ser encontrado ao explorar o menu de opções, logo ao lado da caixa
+                        de entrada.
+                    </p>
+                    <div id="carrossel_conversa" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth rounded-xl mx-auto h-[40vh] w-[55vw] border-3 border-black dark:border-gray-500">
+                        <img src="{% static 'images/carrossel/image.jpg' %}" alt="Slide 1" class="w-full shrink-0 object-cover snap-center">
+                        <img src="{% static 'images/carrossel/image(1).jpg' %}" alt="Slide 2" class="w-full shrink-0 object-cover snap-center">
+                    </div>
+                </div>
+            </div>
+            <div id="sessao_notas" class="flex p-2 justify-center mt-20">
+                <div class="flex w-[80%] items-center">
+                    <div id="carrossel_notas" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth rounded-xl mx-auto h-[40vh] w-[55vw] border-3 border-black dark:border-gray-500">
+                        <img src="{% static 'images/carrossel/image(2).jpg' %}" alt="Slide 3" class="w-full shrink-0 object-cover snap-center">
+                        <img src="{% static 'images/carrossel/image(3).jpg' %}" alt="Slide 4" class="w-full shrink-0 object-cover snap-center">
+                    </div>
+                    <p class="big-text text-justify dark:text-slate-300 ml-5 w-[70%] font-mono">
+                        Na sessão notas, encontrará campos onde você pode fazer anotações, ver as questões que foram
+                        geradas e olhar a explicação daquela questão. Além disso, após dos estudos, é possível fazer
+                        o download das suas anotações clicando no botão download presente no campo notas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="acessibility">
+        <button type="button" id="btn-acessibility" class="fixed top-4 right-4 p-1 bg-violet-600 rounded-[3px] bg-violet-600 hover:bg-violet-800 dark:bg-violet-900 dark:hover:bg-violet-700 cursor-pointer">
+            <img src="{% static 'images/people-nearby-svgrepo-com.svg' %}" alt="Botão de acessibilidade" class="block dark:hidden w-7">
+            <img src="{% static 'images/people-nearby-svgrepo-com(1).svg' %}" alt="Botão de acessibilidade" class="hidden dark:block w-7">
+        </button>
+    
+        <div id="acessibility-options" class="hidden">
+            <button type="button" id="theme-toggle" class="fixed top-19 right-4 p-1 rounded-[3px] bg-violet-600 hover:bg-violet-800 dark:bg-violet-900 dark:hover:bg-violet-700 cursor-pointer">
+                <img src="{% static 'images/sun-2-svgrepo-com.svg' %}" alt="Modo claro" class="w-7 block dark:hidden">
+                <img src="{% static 'images/moon-stars-svgrepo-com(1).svg' %}" alt="Modo escuro" class="w-7 hidden dark:block">
+            </button>
+
+            <button type="button" id="letter-toggle" class="fixed top-30 right-4 p-1 bg-violet-600 hover:bg-violet-800 dark:bg-violet-900 dark:hover:bg-violet-700 rounded-[5px] items-center cursor-pointer">
+                <img src="{% static 'images/letter-english-a-svgrepo-com.svg' %}" alt="Letra maior modo claro" class="w-7 block dark:hidden">
+                <img src="{% static 'images/letter-english-a-svgrepo-com(1).svg' %}" alt="Letra maior modo escuro" class="w-7 hidden dark:block">
+            </button>
+        </div>
+    </div>
+    
+    
+    <a href="./" class="fixed bottom-4 right-4 bg-violet-600 hover:bg-violet-800 dark:bg-violet-900 dark:hover:bg-violet-700 p-2 rounded-[3px] transition-colors">
+        <p class="dark:text-gray-300">Retornar</p>
+    </a>
+
+    {% include './partials/_linkJs.html' %}
+    <script src="{% static 'js/acessibility.js' %}"></script>
+    <script src="{% static 'js/letter.js' %}"></script>
+</body>
+</html>

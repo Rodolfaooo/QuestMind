@@ -10,5 +10,5 @@ def pagina_notas(request):
     return render(request, 'notas.html')
 
 @login_required
-def pagina_sobre(request):
-    return render(request, 'sobre.html')
+def pagina_landingpage(request):
+    return render(request, 'landingpage.html')
