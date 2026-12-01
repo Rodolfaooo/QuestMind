@@ -38,4 +38,16 @@
     .span-cadastro {
         @apply text-2xl m-1;
     }
+
+    .content-user {
+        @apply rounded-[10px] pl-4 p-2 m-2 text-black dark:text-slate-300 bg-gray-400 dark:bg-slate-800;
+    }
+
+    .slct-settings-input {
+        @apply flex flex-1 ml-1 p-1 rounded-[5px] bg-slate-500/60 dark:bg-slate-700 dark:text-slate-300; 
+    }
+
+    .div-settings-input {
+        @apply flex flex-row m-2 p-2 bg-slate-400/60 dark:bg-gray-800 dark:hover:bg-gray-800/60 rounded-[5px] hover:bg-slate-400 items-center;
+    }
 };
